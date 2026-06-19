@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2 id="a"></h2>
+    <h2 id="b"></h2>
+    <h2 id="c"></h2>
+    <h2 id="d"></h2>
+    <h2 id="e"></h2>
+    <script>
+        let a = document.getElementById('a')
+        let b = document.getElementById('b')
+        let c = document.getElementById('c')
+        let d = document.getElementById('d')
+        let e = document.getElementById('e')
+
+        let arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 234, 2345, 3, 222, 23, 4666, 332, 2345, 6, 77, 878, 88]
+        arr.filter(item => item % 2 == 0 ? a.innerHTML += item + ',' : '')
+        arr.filter(item => item > 10 ? b.innerHTML += item + ',' : '')
+
+        let telebeler = [{ ad: 'Jale', yas: 19 }, { ad: 'Aysel', yas: 17 }, { ad: 'Leyla', yas: 22 },
+        { ad: 'Nergiz', yas: 18 }, { ad: 'Fatime', yas: 20 }, { ad: 'Zehra', yas: 19 }, { ad: 'Rovsane', yas: 20 },
+        { ad: 'Aysun', yas: 15 }, { ad: 'Lale', yas: 24 }]
+        telebeler.filter(item => item.ad.length > 5 ? c.innerHTML += item.ad + ',' : '')
+        telebeler.filter(item => item.yas > 18 ? e.innerHTML += item.ad + '->' + item.yas + ',' : '')
+
+        let mehsullar = [{ ad: 'Telefon', qiymet: 1200 }, { ad: 'Mouse', qiymet: 25 },
+        { ad: 'Klaviatura', qiymet: 80 }, { ad: 'Monitor', qiymet: 350 }, { ad: 'USB', qiymet: 15 }]
+        mehsullar.filter(item => item.qiymet < 100 ? d.innerHTML += item.ad + '->' + item.qiymet + ',' : '')
+    </script>
+</body>
+
+</html>
